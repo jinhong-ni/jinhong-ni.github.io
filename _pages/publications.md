@@ -5,9 +5,9 @@ permalink: /publications/
 author_profile: true
 ---
 
-<!-- {% if author.googlescholar %} -->
+{% if author.googlescholar %}
   You can find the full list of my articles on <u><a href="{{author.googlescholar}}">Google Scholar</a>.</u>
-<!-- {% endif %} -->
+{% endif %}
 
 Publications:  [2026](#2026), [2025](#2025)
 

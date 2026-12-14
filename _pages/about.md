@@ -12,7 +12,7 @@ redirect_from:
 
 I am a second-year Ph.D. student at [the Australian National University (ANU)](https://www.anu.edu.au/), where I also received my Bachelor's degree with First-class Honours.
 
-I have general interests in generative modeling, particularly diffusion models and their variants. Currently, I'm working on camera-conditioned video generation.
+I have general interests in generative modeling, particularly diffusion models and their variants. Currently, I'm working on camera-conditioned video generation. I previously worked on multimodal fusion.
 
 Email: <jinhong.ni@anu.edu.au> / <jinhong.ni@outlook.com>
 
@@ -22,6 +22,7 @@ News
 ======
 
 <ul>
+<li>[11/2026] One paper is accepted as a spotlight paper at NeurIPS 2026. </li>
 <li>[08/2026] Two papers are accepted to TMLR 2026. </li>
 <li>[07/2026] One paper is accepted to ECCV 2026. </li>
 <li>[06/2025] One paper is accepted to ICCV 2025. </li>

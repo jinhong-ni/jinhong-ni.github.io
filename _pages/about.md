@@ -10,7 +10,7 @@ redirect_from:
 
 <!-- <strong>More to be updated!</strong> -->
 
-I am a second-year Ph.D. student at [the Australian National University (ANU)](https://www.anu.edu.au/), where I also received my Bachelor's degree with First-class Honours.
+I am a second-year Ph.D. student at [the Australian National University (ANU)](https://www.anu.edu.au/), where I also received my Bachelor's degree with First-class Honours. I am supervised by Dr. Jing Zhang and Dr. Dylan Campbell.
 
 I have general interests in generative modeling, particularly diffusion models and their variants. Currently, I'm working on camera-conditioned video generation. I previously worked on multimodal fusion.
 

@@ -10,5 +10,5 @@ author: 'Tao Jun Lin, <u>Jinhong Ni</u>, Ruyi Zha, Yifu Wang, Xibin Song, Pan Ji
 citation:
 pub_year: '2026' 
 bib:
-award: 
+award: Spotlight
 ---
